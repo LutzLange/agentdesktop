@@ -136,7 +136,7 @@ jobs:
           tool: nextest
 
       - name: Test agent
-        run: cargo nextest run --locked --package agentdesktop-agent --lib
+        run: cargo nextest run --locked --no-fail-fast --package agentdesktop-agent --lib
 
   headless-linux:
     name: Headless Linux static build
